@@ -1,69 +1,355 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Ishit Atwal | Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ishit Atwal | Cloud & DevOps Engineer</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Segoe UI,Arial,sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    color:#333;
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    border:5px solid white;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+    opacity:.9;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 28px;
+    background:white;
+    color:#2563eb;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#2563eb;
+    color:white;
+    border:1px solid white;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+section{
+    padding:70px 0;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:40px;
+    color:#0f172a;
+}
+
+.title h2{
+    font-size:2.2rem;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.skills{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+}
+
+.skill{
+    background:white;
+    padding:18px;
+    text-align:center;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+    font-weight:bold;
+    transition:.3s;
+}
+
+.skill:hover{
+    transform:translateY(-8px);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.project:hover{
+    transform:translateY(-8px);
+}
+
+.project img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:25px;
+}
+
+.project h3{
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.contact{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.contact div{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+footer{
+    background:#0f172a;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:700px){
+
+header h1{
+font-size:2.2rem;
+}
+
+header p{
+font-size:1rem;
+}
+
+}
+</style>
+
 </head>
-<body style="font-family: Arial, sans-serif; margin: 0; background-color: #f4f4f4;">
 
-    <!-- Header -->
-    <header style="background:#0077cc; color:white; text-align:center; padding:30px;">
-        <h1>Ishit Atwal</h1>
-        <p>B.Tech CSE (Cloud Computing) Student</p>
-    </header>
+<body>
 
-    <!-- About -->
-    <section style="padding:20px;">
-        <h2>About Me</h2>
-        <p>
-            Hello! My name is <strong>Ishit Atwal</strong>. I am a B.Tech Computer Science
-            student specializing in Cloud Computing. I enjoy learning AWS, Docker,
-            Kubernetes, Linux, and DevOps tools. My goal is to become a Cloud & DevOps Engineer.
-        </p>
-    </section>
+<header>
 
-    <!-- Skills -->
-    <section style="padding:20px;">
-        <h2>Skills</h2>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Python</li>
-            <li>AWS Cloud</li>
-            <li>Docker</li>
-            <li>Kubernetes</li>
-            <li>Linux</li>
-            <li>Git & GitHub</li>
-        </ul>
-    </section>
+<img src="https://via.placeholder.com/200" alt="Profile Photo">
 
-    <!-- Projects -->
-    <section style="padding:20px;">
-        <h2>Projects</h2>
+<h1>Ishit Atwal</h1>
 
-        <h3>Virtual Academy</h3>
-        <p>Online learning platform built using HTML, CSS, JavaScript, Firebase, and AWS.</p>
+<p>B.Tech CSE (Cloud Computing) | Aspiring Cloud & DevOps Engineer</p>
 
-        <h3>House Renting System</h3>
-        <p>A website where owners list houses and tenants search for rental properties.</p>
+<a href="#contact" class="btn">Contact Me</a>
 
-        <h3>Healthcare Management System</h3>
-        <p>Cloud-based healthcare application using Node.js, MongoDB, React, and AWS.</p>
-    </section>
+</header>
 
-    <!-- Contact -->
-    <section style="padding:20px;">
-        <h2>Contact</h2>
-        <p>Email: your-email@example.com</p>
-        <p>GitHub: github.com/IshitAtwal</p>
-        <p>LinkedIn: linkedin.com/in/your-profile</p>
-    </section>
+<section>
+<div class="container">
 
-    <!-- Footer -->
-    <footer style="background:#0077cc; color:white; text-align:center; padding:15px;">
-        <p>&copy; 2026 Ishit Atwal. All Rights Reserved.</p>
-    </footer>
+<div class="title">
+<h2>About Me</h2>
+</div>
+
+<div class="card">
+<p>
+Hello! I'm <strong>Ishit Atwal</strong>, a Computer Science student specializing
+in Cloud Computing. I enjoy building scalable applications,
+deploying cloud infrastructure, and learning modern DevOps practices.
+
+My areas of interest include AWS, Docker, Kubernetes, Linux,
+Terraform, CI/CD, and Full Stack Web Development.
+I aim to become a professional Cloud & DevOps Engineer who builds secure,
+high-performance cloud solutions.
+</p>
+</div>
+
+</div>
+</section>
+
+<section style="background:#eef4ff;">
+
+<div class="container">
+
+<div class="title">
+<h2>Technical Skills</h2>
+</div>
+
+<div class="skills">
+
+<div class="skill">AWS Cloud</div>
+<div class="skill">Linux</div>
+<div class="skill">Docker</div>
+<div class="skill">Kubernetes</div>
+<div class="skill">Terraform</div>
+<div class="skill">Git & GitHub</div>
+<div class="skill">Python</div>
+<div class="skill">HTML & CSS</div>
+<div class="skill">JavaScript</div>
+<div class="skill">Node.js</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="container">
+
+<div class="title">
+<h2>Projects</h2>
+</div>
+
+<div class="projects">
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800" alt="">
+
+<div class="project-content">
+
+<h3>Virtual Academy</h3>
+
+<p>
+Cloud-based online learning platform using HTML, CSS,
+JavaScript, Firebase and AWS deployment.
+</p>
+
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800" alt="">
+
+<div class="project-content">
+
+<h3>House Renting System</h3>
+
+<p>
+Modern web application where owners list houses and tenants
+search properties based on category, floor, and location.
+</p>
+
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800" alt="">
+
+<div class="project-content">
+
+<h3>Healthcare Management</h3>
+
+<p>
+A cloud-powered healthcare management system using React,
+Node.js, MongoDB, and AWS services.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="contact" style="background:#eef4ff;">
+
+<div class="container">
+
+<div class="title">
+<h2>Contact</h2>
+</div>
+
+<div class="contact">
+
+<div>
+<h3>Email</h3>
+<p>your-email@example.com</p>
+</div>
+
+<div>
+<h3>GitHub</h3>
+<p>github.com/IshitAtwal</p>
+</div>
+
+<div>
+<h3>LinkedIn</h3>
+<p>linkedin.com/in/your-profile</p>
+</div>
+
+<div>
+<h3>Location</h3>
+<p>India</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Ishit Atwal | Cloud & DevOps Portfolio</p>
+
+</footer>
 
 </body>
 </html>
